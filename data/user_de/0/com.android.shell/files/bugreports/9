@@ -1,0 +1,6 @@
+Vibrate: 'cmd vibrator_manager synced -f -d dumpstate oneshot 75'
+Vibrate: 'cmd vibrator_manager synced -f -d dumpstate oneshot 75'
+Vibrate: 'cmd vibrator_manager synced -f -d dumpstate oneshot 75'
+Final progress: 7350/7364 (estimated 5000)
+Saving stats (total=7350, runs=1, average=7350) on /bugreports/dumpstate-stats.txt
+done (id 1)
