@@ -6,3 +6,18 @@ Error with service 'android.os.UpdateEngineStableService' while dumping: FAILED_
 Can't find service: android.service.gatekeeper.IGateKeeperService
 Can't find service: vold
 Duration of 'DUMPSYS': 41.17s
+Adding dir /data/misc/bluetooth/logs (recursive: 1)
+Duration of 'APP SERVICES PLATFORM': 1.38s
+Duration of 'APP SERVICES NON-PLATFORM': 6.85s
+Duration of 'APP PROVIDERS PLATFORM': 0.56s
+Duration of 'APP PROVIDERS NON-PLATFORM': 0.56s
+Adding dir /linkerconfig (recursive: 1)
+Adding frozen processes from /sys/fs/cgroup
+Duration of 'DUMPSTATE': 85.99s
+Adding main entry (bugreport-cloud_global-TP1A.220624.014-2026-12-17-04-52-40.txt) from /data/user_de/0/com.android.shell/files/bugreports/bugreport-cloud_global-TP1A.220624.014-2026-12-17-04-52-40.tmp to .zip bugreport
+dumpstate id 1 finished around 2026/12/17 04:54:48 (128 s)
+Adding zip text entry main_entry.txt
+dumpstate_log.txt entry on zip file logged up to here
+
+Removing temporary file /data/user_de/0/com.android.shell/files/bugreports/bugreport-cloud_global-TP1A.220624.014-2026-12-17-04-52-40.tmp
+Going to copy file (/data/user_de/0/com.android.shell/files/bugreports/
