@@ -1,0 +1,8 @@
+
+
+Adding dir /data/misc/snapshotctl_log (recursive: 0)
+Error with service 'android.os.UpdateEngineService' while dumping: FAILED_TRANSACTION
+Error with service 'android.os.UpdateEngineStableService' while dumping: FAILED_TRANSACTION
+Can't find service: android.service.gatekeeper.IGateKeeperService
+Can't find service: vold
+Duration of 'DUMPSYS': 41.17s
